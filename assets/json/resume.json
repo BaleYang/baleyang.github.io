@@ -1,12 +1,25 @@
 {
   "basics": {
     "name": "Jianing Yang",
-    "label": "Master's student at <a href='https://www.sp.ipc.i.u-tokyo.ac.jp/index-en'>Saruwatari & Saito lab</a>, <a href='https://www.u-tokyo.ac.jp/'>UTokyo</a>",
+    "affiliation": "Master's student at <a href='https://www.sp.ipc.i.u-tokyo.ac.jp/index-en'>Saruwatari & Saito lab</a>, <a href='https://www.u-tokyo.ac.jp/'>UTokyo</a>; AI Research Engineer/Scientist at <a href='https://www.salesforce.com/ai-research/'>Salesforce AI Research</a>",
     "image": "",
-    "email(personal)": "jianingyang642 [at] gmail.com",
-    "email(university)": "baleyang [at] g.ecc.u-tokyo.ac.jp"
+    "email (personal)": "jianingyang642 [at] gmail.com",
+    "email (university)": "baleyang [at] g.ecc.u-tokyo.ac.jp"
   },
   "work": [
+    {
+      "name": "Salesforce AI Research",
+      "position": "AI Research Engineer/Scientist",
+      "url": "https://www.salesforce.com/ai-research/",
+      "icon": "assets/img/logos/salesforce.png",
+      "location": "Washington State, USA",
+      "startDate": "2026-07",
+      "endDate": "now",
+      "summary": "Researching and developing voice agents.",
+      "highlights": [
+        "Member of the team behind <a href='https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini'>SOV-Omni-1-Mini</a>, Salesforce's open-weight speech understanding and reasoning model for voice agents."
+      ]
+    },
     {
       "name": "SB Intuitions",
       "position": "Research Scientist Intern",
@@ -14,15 +27,25 @@
       "icon": "assets/img/logos/sb-intuitions.png",
       "location": "Tokyo, Japan",
       "startDate": "2025-07",
-      "endDate": "now",
-      "summary": "Work on LLM-based speech-to-speech and TTS systems, focusing on end-to-end real-time dialogue systems and expressive, natural speech generation."
+      "endDate": "2026-06",
+      "summary": "Worked on LLM-based speech-to-speech and TTS systems, focusing on end-to-end real-time dialogue systems and expressive, natural speech generation."
+    },
+    {
+      "name": "The University of Tokyo",
+      "position": "Research Assistant",
+      "url": "https://www.u-tokyo.ac.jp/",
+      "icon": "assets/img/logos/utokyo.png",
+      "location": "Tokyo, Japan",
+      "startDate": "2025-07",
+      "endDate": "2026-02",
+      "summary": "Worked on deep learning for speech processing and automatic speech quality evaluation, developing techniques to assess and improve the naturalness, expressiveness, and clarity of speech."
     },
     {
       "name": "NTT Human Informatics Laboratories",
       "position": "Research Scientist Intern",
       "url": "https://www.rd.ntt/e/hil/",
       "icon": "assets/img/logos/ntt.png",
-      "location": "Tokyo, Japan",
+      "location": "Yokosuka, Japan",
       "startDate": "2025-08",
       "endDate": "2025-09",
       "summary": "Engaged in research on expressive speech synthesis using diffusion models."
@@ -46,6 +69,16 @@
       "startDate": "2024-09",
       "endDate": "2025-03",
       "summary": "Developed lightweight camera deep learning models for Huawei in the Camera AI team."
+    },
+    {
+      "name": "Institute of Science Tokyo",
+      "position": "Undergraduate Research Assistant",
+      "url": "https://www.isct.ac.jp/en",
+      "icon": "assets/img/logos/science-tokyo.png",
+      "location": "Tokyo, Japan",
+      "startDate": "2023-12",
+      "endDate": "2025-03",
+      "summary": "Engaged in research on speech processing and text-to-speech (TTS) technologies."
     }
   ],
   "education": [
@@ -65,15 +98,14 @@
       "location": "Tokyo, Japan",
       "url": "https://www.isct.ac.jp/en",
       "studyType": "Bachelor of Engineering in Information and Communications Engineering",
-      "Advisor": "<a href='http://www.ts.ip.titech.ac.jp/shinot/index.html/'>Prof. Takahiro Shinozaki</a>",
+      "Advisor": "<a href='http://www.ts.ip.titech.ac.jp/shinot/index.html'>Prof. Takahiro Shinozaki</a>",
       "Research areas": "Speech Processing, Text-to-Speech",
       "icon": "assets/img/logos/science-tokyo.png",
-      "startDate": "2022-04",
+      "startDate": "2021-04",
       "endDate": "2025-03"
     }
   ],
   "awards": [
-    
     {
       "title": "Privately Funded Scholarships of Horse Future Welfare Foundation",
       "date": "2023-04",
@@ -83,6 +115,20 @@
       "title": "ASSURAN International Scholarship",
       "date": "2021-04",
       "url": "https://as-isf.com"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "AWS Certified Machine Learning – Specialty",
+      "issuer": "Amazon Web Services (AWS)",
+      "date": "2024-04",
+      "url": "https://aws.amazon.com/certification/certified-machine-learning-specialty/"
+    },
+    {
+      "name": "AWS Certified Cloud Practitioner",
+      "issuer": "Amazon Web Services (AWS)",
+      "date": "2024-04",
+      "url": "https://aws.amazon.com/certification/certified-cloud-practitioner/"
     }
   ],
   "languages": [
