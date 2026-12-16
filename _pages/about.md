@@ -6,7 +6,7 @@ subtitle: Master's student at <a href='https://www.sp.ipc.i.u-tokyo.ac.jp/index-
 
 profile:
   align: right
-  image: yjn.jpg
+  image: yjn_2_portrait.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Room #141, Engineering bldg. #6, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8656, Japan</p>
